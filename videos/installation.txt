@@ -1,0 +1,4 @@
+pip install opencv-python
+pip install pytesseract
+
+"E:\cs2\videos\tessdata\tesseract.exe"
